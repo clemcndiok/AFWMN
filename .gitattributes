@@ -1,0 +1,23 @@
+# Set default behavior to automatically normalize line endings
+* text=auto
+
+# Explicitly declare text files you want to always normalize
+*.js text
+*.vue text
+*.css text
+*.html text
+*.json text
+*.md text
+*.txt text
+
+# Files that should remain as-is (binary files)
+*.png binary
+*.jpg binary
+*.gif binary
+*.ico binary
+*.pdf binary
+*.zip binary
+
+# For Windows, explicitly handle batch files
+*.bat text eol=crlf
+*.cmd text eol=crlf
